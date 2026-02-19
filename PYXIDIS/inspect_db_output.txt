@@ -1,0 +1,30 @@
+Tables: ['users', 'projects', 'predictions', 'cohorts', 'ind_reports']
+  users: 6 rows
+  projects: 10 rows
+  predictions: 30 rows
+  cohorts: 18 rows
+  ind_reports: 1 rows
+
+Projects columns:
+  (0, 'id', 'INTEGER', 1, None, 1)
+  (1, 'title', 'VARCHAR', 0, None, 0)
+  (2, 'description', 'VARCHAR', 0, None, 0)
+  (3, 'owner_id', 'INTEGER', 0, None, 0)
+  (4, 'created_at', 'DATETIME', 0, None, 0)
+  (5, 'is_deleted', 'BOOLEAN', 0, '0', 0)
+
+Sample cohort results_json sizes:
+  Cohort 18: results_json = 133298100 bytes (127.12 MB)
+  Cohort 7: results_json = 58467464 bytes (55.76 MB)
+  Cohort 15: results_json = 52285780 bytes (49.86 MB)
+  Cohort 3: results_json = 29279856 bytes (27.92 MB)
+  Cohort 2: results_json = 29278714 bytes (27.92 MB)
+
+Sample prediction result_json sizes:
+  Prediction 23: result_json = 2031 bytes (0.0 MB)
+  Prediction 27: result_json = 2031 bytes (0.0 MB)
+  Prediction 29: result_json = 2029 bytes (0.0 MB)
+  Prediction 24: result_json = 2028 bytes (0.0 MB)
+  Prediction 25: result_json = 2028 bytes (0.0 MB)
+
+Total DB file size: 375.32 MB
